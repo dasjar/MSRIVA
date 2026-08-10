@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data
+data/
+datasets/
+*.npy
+*.npz
+*.mat
+*.nii
+*.nii.gz
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# Model checkpoints / generated outputs
+*.pt
+*.pth
+*.ckpt
+outputs/
+output/
+results/
+checkpoints/
+logs/
+runs/
+
+# Local / sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*token*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / audit files
+*.log
+*.tmp
+*.bak
+project_audit.txt
+*_audit.txt
